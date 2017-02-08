@@ -1,2 +1,2 @@
-[[https://github.com/Victor75Landureau/NodeJS/master/wiki/Dashboard.png|alt=dashboard]]
+[[https://github.com/Victor75Landureau/NodeJS/blob/master/wiki/Dashboard.png|alt=dashboard]]
 
