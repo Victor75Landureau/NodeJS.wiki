@@ -1,7 +1,2 @@
-[[wiki/Dashboard.png]]
-[[wiki/log_error_1.png]]
-[[wiki/log_error_2.png]]
-[[wiki/logout.png]]
-[[wiki/Register.png]]
-[[wiki/Register_done.png]]
-[[wiki/Register_error.png]]
+[[https://github.com/Victor75Landureau/NodeJS/wiki/Dashboard.png|alt=dashboard]]
+
